@@ -9,5 +9,6 @@ Post version 1.0 features:
 
 Things Naya can work with when she starts:
 * Importing cities from Wikitravel
+    * hehe
 * Add gsp-coordinates and images to all listings
 * Add tags to listings
