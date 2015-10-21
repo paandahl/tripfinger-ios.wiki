@@ -9,6 +9,14 @@ Post version 1.0 features:
 
 Things Naya can work with when she starts:
 * Importing cities from Wikitravel
-    * hehe
-* Add gsp-coordinates and images to all listings
-* Add tags to listings
+    * Refining text
+    * Filling in missing GPS-coordinates
+    * Filling in missing pictures
+    * Cropping and compressing pictures
+    * Adding categories and tags to content
+* Importing hotels from Booking.com
+* Importing activities from Getyourguide.com
+* Running of AdWords campaigns
+* Running of Facebook campagins
+* User interface testing
+* Translation to Russian
