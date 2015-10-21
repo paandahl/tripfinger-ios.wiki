@@ -19,4 +19,6 @@ Things Naya can work with when she starts:
 * Running of AdWords campaigns
 * Running of Facebook campagins
 * User interface testing
+* Beta tester communication
+* Qualifying bug reports by reproducing them
 * Translation to Russian
