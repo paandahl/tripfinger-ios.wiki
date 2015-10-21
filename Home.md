@@ -20,5 +20,6 @@ Things Naya can work with when she starts:
 * Running of Facebook campagins
 * User interface testing
 * Beta tester communication
+* Customer support
 * Qualifying bug reports by reproducing them
 * Translation to Russian
