@@ -5,3 +5,4 @@ Potential beta testers:
 * Mike Fallon - Toronto
 * Nuno Cardoso - Oslo
 * Olga Korablyova - Kiev
+* Lelanie Roux - Amsterdam
