@@ -4,6 +4,8 @@ Welcome to the tripfinger wiki!
 
 [[Milestones]]
 
+[[Photo details]]
+
 [[Beta testers]]
 
 ### Post version 1.0 features:
