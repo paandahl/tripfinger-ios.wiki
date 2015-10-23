@@ -1,8 +1,8 @@
 Photos needs to be available in the following formats:
 
-Full-screen: 16:9
+Full-screen-view: 16:9 or 4:3 with boxes
 
-List-view: 16:9
+List-view: 4:3
 
 Swiper-card: 1:1
 
