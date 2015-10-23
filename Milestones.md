@@ -1,6 +1,7 @@
 ### Milestone 1: Alpha-version
 
 Deadline: 10. November
+
 Locations availabe: Brussels
 
 The goal of the first milestone is to demonstrate the product to investors. Another point is to reach a stage where we know more or less where the UI is going, and easier be able to make a roadmap for the final product.
@@ -8,6 +9,7 @@ The goal of the first milestone is to demonstrate the product to investors. Anot
 ### Milestone 2: Beta-version
 
 Deadline: 1. December
+
 Locations available: Brussels, Bangkok, up to 2 more cities where we have testers
 
 This will be the first version with external testers. We have to gather a group of at least 3-5 individuals to test the app through Testflight. 
@@ -15,4 +17,5 @@ This will be the first version with external testers. We have to gather a group 
 ### Milestone 3: First release
 
 Deadline: 1. January
+
 Locations available: All top [[cities]].
