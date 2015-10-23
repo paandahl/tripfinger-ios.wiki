@@ -1,8 +1,6 @@
 Potential beta testers:
 
 * Wannes Vermeulen - Brussels
-* Els Dewaelheyns - Brussels
-* Ilke Dewaelheyns - Brussels
-* Kevin Peerenboms - Brussels
+* Els Dewaelheyns - Brussels (maybe also Ilke + Kevin)
 * Mike Fallon - Toronto
 * Nuno Cardoso - Oslo
