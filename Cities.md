@@ -14,6 +14,7 @@ Top priority cities for the app are:
 * Belgium - Brussels
 * Spain - Barcelona
 * Istanbul - Turkey, Antalya
+* Russia - Moscow, St. Petersburg
 
 * USA - Miami, New York, San Fransisco, Las Vegas, Los Angeles
 * Canada - Vancouver, Toronto
