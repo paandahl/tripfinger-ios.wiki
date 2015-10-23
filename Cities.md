@@ -1,10 +1,10 @@
 Top priority cities for the app are:
 
-Norway - Oslo
-Sweden - Stockholm
-Denmark - Copenhagen
-Finland - Helsinki
-Germany - Berlin, Munchen
+* Norway - Oslo
+* Sweden - Stockholm
+* Denmark - Copenhagen
+* Finland - Helsinki
+* Germany - Berlin, Munchen
 Netherlands - Amsterdam
 France - Paris
 Poland - Krakow, Warsaw
