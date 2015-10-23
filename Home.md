@@ -2,12 +2,12 @@ Welcome to the tripfinger wiki!
 
 [[Technical]]
 
-## Post version 1.0 features:
+### Post version 1.0 features:
 
 * Internationalization of UI
 * Internationalization of content
 
-## Things Naya can work with when she starts:
+### Things Naya can work with when she starts:
 * Importing cities from Wikitravel
     * Refining text
     * Filling in missing GPS-coordinates
