@@ -14,8 +14,10 @@ Locations available: Brussels, Bangkok, up to 2 more cities where we have tester
 
 This will be the first version with external testers. We have to gather a group of at least 3-5 individuals to test the app through Testflight. 
 
+Content-creation tools has to be ready, so Naya can populate cities with sights, hotels, and activities. And edit content.
+
 ### Milestone 3: First release
 
 Deadline: 1. January
 
-Locations available: All top [[cities]].
+Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
