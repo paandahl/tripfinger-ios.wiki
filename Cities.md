@@ -39,3 +39,5 @@ Top priority cities for the app are:
 * South Africa - Cape Town
 * Tanzania - Zanzibar
 * Egypt - Cairo
+
+* Australia - Sydney
