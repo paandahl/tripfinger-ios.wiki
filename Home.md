@@ -1,6 +1,7 @@
 Welcome to the tripfinger wiki!
 
 [[Technical]]
+[[Milestones]]
 
 ### Post version 1.0 features:
 
