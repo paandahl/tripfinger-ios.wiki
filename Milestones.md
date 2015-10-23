@@ -21,3 +21,11 @@ Content-creation tools has to be ready, so Naya can populate cities with sights,
 Deadline: 1. January
 
 Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
+
+### Milestone 4: Beta-release for Android
+
+Deadline: 1. February
+
+### Milestone 5: First-release, Android
+
+Deadline: 1. March
