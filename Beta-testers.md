@@ -4,3 +4,4 @@ Potential beta testers:
 * Els Dewaelheyns - Brussels (maybe also Ilke + Kevin)
 * Mike Fallon - Toronto
 * Nuno Cardoso - Oslo
+* Olga Korablyova - Kiev
