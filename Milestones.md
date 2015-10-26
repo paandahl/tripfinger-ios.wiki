@@ -6,7 +6,13 @@ Locations availabe: Brussels
 
 The goal of the first milestone is to demonstrate the product to investors. Another point is to reach a stage where we know more or less where the UI is going, and easier be able to make a roadmap for the final product.
 
-### Milestone 2: Beta-version
+### Milestone 2: Content-creation
+
+Deadline: 23. November
+
+Tools for content creation needs to be ready, so that Naya can add content for the relevant Beta-cities before M3.
+
+### Milestone 3: Beta-version
 
 Deadline: 1. December
 
@@ -16,13 +22,13 @@ This will be the first version with external testers. We have to gather a group 
 
 Content-creation tools has to be ready, so Naya can populate cities with sights, hotels, and activities. And edit content.
 
-### Milestone 3: First release
+### Milestone 4: First release
 
 Deadline: 1. January
 
 Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
 
-### Milestone 4: Beta-release for Android
+### Milestone 5: Beta-release for Android
 
 Deadline: 1. February
 
