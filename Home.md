@@ -4,6 +4,8 @@ Welcome to the tripfinger wiki!
 
 [[Milestones]]
 
+[[Monthly reports]]
+
 [[Photo details]]
 
 [[Beta testers]]
