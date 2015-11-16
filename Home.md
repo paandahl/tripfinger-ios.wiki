@@ -1,6 +1,6 @@
 Welcome to the tripfinger wiki!
 
-* [[Technical]]
+* [[Technical notes]]
 * [[Milestones]]
 * [[Monthly reports]]
 * [[Photo details]]
