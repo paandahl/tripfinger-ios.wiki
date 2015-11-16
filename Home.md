@@ -1,14 +1,10 @@
 Welcome to the tripfinger wiki!
 
-[[Technical]]
-
-[[Milestones]]
-
-[[Monthly reports]]
-
-[[Photo details]]
-
-[[Beta testers]]
+* [[Technical]]
+* [[Milestones]]
+* [[Monthly reports]]
+* [[Photo details]]
+* [[Beta testers]]
 
 ### Post version 1.0 features:
 
