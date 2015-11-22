@@ -18,3 +18,16 @@ December 2015
 Hotel bookings. Activity bookings. Security. Streamline, test, fix. 
 
 January 2016
+
+?? Make app better, improve content ??
+
+February 2015
+
+?? Make app better, improve content ??
+AND - do course on Android dev
+
+March 2015
+Make beta of Android app.
+
+Apr 2015
+Make release of Android app.
