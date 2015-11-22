@@ -27,7 +27,9 @@ February 2015
 AND - do course on Android dev
 
 March 2015
+
 Make beta of Android app.
 
-Apr 2015
+April 2015
+
 Make release of Android app.
