@@ -30,8 +30,8 @@ Locations available: At least 30 important [[cities]] at usable level. Bangkok a
 
 ### Milestone 5: Beta-release for Android
 
-Deadline: 1. March
+Deadline: 1. April
 
 ### Milestone 5: First-release, Android
 
-Deadline: 1. April
+Deadline: 1. May
