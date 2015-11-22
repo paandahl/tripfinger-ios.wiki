@@ -5,3 +5,16 @@ Finished the business plan. Did a course on iOS programming. Started creating a 
 **October 2015**
 
 Turned the app into a usable demo, with a Guide-wiew, a Swipe-view, a List-view and a Map-view. Also implemented a Search-view, and a Details-view. Made a server-side application that delivers data. And made a parser for Wikivoyage-content.
+
+
+Future:
+
+November 2015
+
+Content creation tools. Adaptation of data model. Offline-mode in app.
+
+December 2015
+
+Hotel bookings. Activity bookings. Security. Streamline, test, fix. 
+
+January 2016
