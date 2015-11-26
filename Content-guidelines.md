@@ -1,3 +1,5 @@
+[[POI gathering]]
+
 Steps to take after importing a Wikivoyage page:
 
 * Check if there are useful description lists (easier done through code)
