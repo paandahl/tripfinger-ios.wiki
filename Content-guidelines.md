@@ -14,21 +14,10 @@ Steps to take after importing a Wikivoyage page:
 * Climate.
 * Visa.
 * How to get.
-* Transport
-** public transport
-*** bus 
-*** train
-*** sea transport
-*** plane
-** Hitchhiking
-* Connection
-** Internet
-** Mobile
+* Transport** public transport*** bus *** train*** sea transport*** plane** Hitchhiking
+* Connection** Internet** Mobile
 * Food
-* Accomodation
-** Hostels/Hotels/Guest houses
-** Tent
-** Stay with locals
+* Accomodation** Hostels/Hotels/Guest houses** Tent** Stay with locals
 * Buy
 * Celebrations
 * Difficulties
