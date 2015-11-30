@@ -12,7 +12,7 @@ Tech: Made admin-tool to manage countries, cities, neighbourhoods, and attractio
 
 Content: Started work on Brussels attractions.
 
-Future:
+**Future:**
 
 December 2015
 
