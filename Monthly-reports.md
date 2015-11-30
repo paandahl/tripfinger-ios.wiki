@@ -8,7 +8,7 @@ Tech: Turned the app into a usable demo, with a Guide-wiew, a Swipe-view, a List
 
 **November 2015**
 
-Tech: Made admin-tool to manage countries, cities, neighbourhoods, and attractions. Improved data model on server-side, got Wikivoyage-parter up to speed for Belgium/Bangkok and Thailand/Bangkok. Implemented rudimentary offline-mode in app.
+Tech: Made admin-tool to manage countries, cities, neighbourhoods, and attractions. Improved data model on server-side, got Wikivoyage-parser up to speed for Belgium/Bangkok and Thailand/Bangkok. Implemented rudimentary offline-mode in app.
 
 Content: Started work on Brussels attractions.
 
