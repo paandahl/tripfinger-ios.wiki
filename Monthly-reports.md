@@ -1,17 +1,18 @@
 **September 2015**
 
-Finished the business plan. Did a course on iOS programming. Started creating a prototype iOS-application with a Skobbler-map, and a swiper.
+Tech: Finished the business plan. Did a course on iOS programming. Started creating a prototype iOS-application with a Skobbler-map, and a swiper.
 
 **October 2015**
 
-Turned the app into a usable demo, with a Guide-wiew, a Swipe-view, a List-view and a Map-view. Also implemented a Search-view, and a Details-view. Made a server-side application that delivers data. And made a parser for Wikivoyage-content.
+Tech: Turned the app into a usable demo, with a Guide-wiew, a Swipe-view, a List-view and a Map-view. Also implemented a Search-view, and a Details-view. Made a server-side application that delivers data. And made a parser for Wikivoyage-content.
 
+**November 2015**
+
+Tech: Made admin-tool to manage countries, cities, neighbourhoods, and attractions. Improved data model on server-side, got Wikivoyage-parter up to speed for Belgium/Bangkok and Thailand/Bangkok. Implemented rudimentary offline-mode in app.
+
+Content: Started work on Brussels attractions.
 
 Future:
-
-November 2015
-
-Content creation tools. Adaptation of data model. Offline-mode in app.
 
 December 2015
 
