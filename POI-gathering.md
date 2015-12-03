@@ -9,4 +9,17 @@
 * Make a list of free attractions/activities.
 
 
+# Hotel-algorithm
+
+Calculate median price for the bottom 5%.
+Calculate median.
+
+Max-price for budget will be the average of those two numbers.
+
+Budget: Sort by price, and start from bottom. Everything that has more than 8.0 is included - until 30 hotels are selected, or max-price is reached.
+
+Max-price for midrange will be the median price.
+Everything between this price, and where the budget stopped, will be sorted by rating - and the top 30 will be selected, with a minimum rating of 7.
+
+Everything else will be sorted, and selected by rating.
 
