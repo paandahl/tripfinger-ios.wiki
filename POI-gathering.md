@@ -16,7 +16,7 @@ Calculate median.
 
 Max-price for budget will be the average of those two numbers.
 
-Budget: Sort by price, and start from bottom. Everything that has more than 8.0 is included - until 30 hotels are selected, or max-price is reached.
+Budget: Sort by price, and start from bottom. Everything that has more than 8.0 is included - until 30 hotels are selected, or max-price is reached. If there are still not 30 by the time the max-price is reached, sort the remaining ones by price, minimum rating 7.
 
 Max-price for midrange will be the median price.
 Everything between this price, and where the budget stopped, will be sorted by rating - and the top 30 will be selected, with a minimum rating of 7.
