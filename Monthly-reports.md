@@ -20,7 +20,7 @@ Started work on hotel imports. Created search indexing on server. Added support 
 
 Make game-plan for dealing with foreign alphabets for street names (map + search).
 Streamline, test, fix. 
-Hotels. Activity bookings. Security. Release beta.
+Release beta. Hotels. Activity bookings. Security.
 
 January 2016
 
