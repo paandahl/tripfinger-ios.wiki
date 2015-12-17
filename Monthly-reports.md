@@ -16,7 +16,11 @@ Content: Started work on Brussels attractions.
 
 December 2015
 
-Hotel bookings. Activity bookings. Security. Streamline, test, fix. 
+Started work on hotel imports - charted limitations in relation to Booking.com, Skobbler. Created indexing solutions on server for searching. Updated admin/server/app to support continents. 
+
+Make game-plan for dealing with foreign alphabets for street names (map + search).
+Streamline, test, fix. 
+Hotels. Activity bookings. Security. Release beta.
 
 January 2016
 
