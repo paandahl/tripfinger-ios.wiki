@@ -16,7 +16,7 @@ Content: Started work on Brussels attractions.
 
 December 2015
 
-Started work on hotel imports - charted limitations in relation to Booking.com, Skobbler. Created indexing solutions on server for searching. Updated admin/server/app to support continents. 
+Started work on hotel imports. Created search indexing on server. Added support for continents. Made consultant deal with JR.
 
 Make game-plan for dealing with foreign alphabets for street names (map + search).
 Streamline, test, fix. 
