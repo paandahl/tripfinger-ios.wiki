@@ -23,17 +23,17 @@ Deadline: 1. April
 Deadline: 1. May
 
 
-Previous milestones:
+### Previous milestones:
 
 #### Milestone 1: Alpha-version
 
-Deadline: 10. November
+**Deadline: 10. November**
 
 Locations availabe: Brussels
 
 The goal of the first milestone is to demonstrate the product to investors. Another point is to reach a stage where we know more or less where the UI is going, and easier be able to make a roadmap for the final product.
 
-#### Milestone 2: Content-creation
+**Milestone 2: Content-creation**
 
 Deadline: 23. November
 
