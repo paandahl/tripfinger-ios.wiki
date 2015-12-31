@@ -1,6 +1,6 @@
 ### Milestone 3: Beta-version
 
-Deadline: 1. December
+Deadline: 15. January
 
 Locations available: Brussels, Bangkok, up to 2 more cities where we have testers
 
@@ -10,7 +10,7 @@ Content-creation tools has to be ready, so Naya can populate cities with sights,
 
 ### Milestone 4: First release
 
-Deadline: 1. January
+Deadline: 15. February
 
 Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
 
