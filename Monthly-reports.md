@@ -12,17 +12,18 @@ Tech: Made admin-tool to manage countries, cities, neighbourhoods, and attractio
 
 Content: Started work on Brussels attractions.
 
+**December 2015**
+
+Tech: Started work on hotel imports. Created search indexing on server. Added support for continents. Made consultant deal with JR an did 50 hours for him. Fixed alphabet problem on map. Added authentication in admin / secured content from outsiders.
+
+Content: Finished first version of attractions for Brussels, Bangkok, Pattaya. Lots of pictures taken.
+
 **Future:**
 
-December 2015
-
-Started work on hotel imports. Created search indexing on server. Added support for continents. Made consultant deal with JR.
-
-Make game-plan for dealing with foreign alphabets for street names (map + search).
-Streamline, test, fix. 
-Release beta. Hotels. Activity bookings. Security.
-
 January 2016
+
+Streamline, test, fix. Release beta. 
+Hotels. Activity bookings. 
 
 ?? Make app better, improve content ??
 
