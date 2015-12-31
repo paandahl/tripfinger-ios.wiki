@@ -25,9 +25,9 @@ Deadline: 1. May
 
 ### Previous milestones:
 
-#### Milestone 1: Alpha-version
+**Milestone 1: Alpha-version**
 
-**Deadline: 10. November**
+Deadline: 10. November
 
 Locations availabe: Brussels
 
