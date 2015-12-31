@@ -14,7 +14,13 @@ Deadline: 15. February
 
 Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
 
-### Milestone 5: Beta-release for Android
+### Milestone 5: Asia-release
+
+Deadline: 15. March
+
+Locations available: Most important countries / cities in south east asia.
+
+### Milestone 6: Beta-release for Android
 
 Deadline: 1. April
 
