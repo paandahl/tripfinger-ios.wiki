@@ -8,7 +8,7 @@ This will be the first version with external testers. We have to gather a group 
 
 Content-creation tools has to be ready, so Naya can populate cities with sights, hotels, and activities. And edit content.
 
-### Milestone 3: First release
+### Milestone 3: First iOS release
 
 Deadline: 15. February
 
@@ -20,13 +20,17 @@ Deadline: 15. March
 
 Locations available: Most important countries / cities in south east asia.
 
-### Milestone 5: Beta-release for Android
+### Milestone 5: Website-relase
 
-Deadline: 1. April
+Deadline: 15. April
 
-### Milestone 6: First-release, Android
+### Milestone 6: Beta-release for Android
 
 Deadline: 1. May
+
+### Milestone 7: First-release, Android
+
+Deadline: 1. June
 
 
 ### Previous milestones:
