@@ -12,7 +12,7 @@ Content-creation tools has to be ready, so Naya can populate cities with sights,
 
 Deadline: 1. March
 
-Locations available: At least 30 important [[cities]] at usable level. Bangkok at super-level.
+Locations available: Several [[cities]] at usable level. Bangkok at super-level. Thailand as a complete country.
 
 ### Milestone 4: Asia-release
 
