@@ -4,6 +4,10 @@ Maven-command to generate Java-based Appengine skeleton project:
 
 Osmosis:
 
+Get cities:
+
+    osmosis-0.44.1/package/bin/osmosis --read-pbf thailand-latest.osm.pbf --tf accept-relations place=city,town,village --tf accept-ways place=city,town,village --tf accept-nodes place=city,town,village --write-xml cities.osm
+
 Get subways and entrances:
 
     osmosis-0.44.1/package/bin/osmosis --read-pbf thailand-latest.osm.pbf --tf accept-ways railway=subway,subway_entrance --tf accept-relations public_transport=stop_area --used-node --write-xml subway.osm
