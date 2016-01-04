@@ -19,4 +19,6 @@ Get boundaries:
 
     osmosis-0.44.1/package/bin/osmosis --read-pbf thailand-latest.osm.pbf --tf accept-relations boundary=administrative --used-way --used-node --write-xml borders.osm
 
+## Alternative map solutions
 
+https://github.com/mapbox/mapbox-gl-native
