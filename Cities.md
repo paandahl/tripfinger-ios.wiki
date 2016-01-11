@@ -1,6 +1,6 @@
 Top priority cities for the app are:
 
-## Asian countries
+## First batch of Asian countries
 
 * Thailand - Bangkok, Pattaya, Chiang Mai, Ph__uket
 * Malaysia -Kuala Lumpur, Georgetown, _Borneo_
