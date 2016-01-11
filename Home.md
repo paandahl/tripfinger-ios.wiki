@@ -1,10 +1,13 @@
 Welcome to the tripfinger wiki!
 
 * [[Content guidelines]]
+
 * [[Technical notes]]
+* [[Photo details]]
+* [[Style guide Java]]
+
 * [[Milestones]]
 * [[Monthly reports]]
-* [[Photo details]]
 * [[Beta testers]]
 
 ### Post version 1.0 features:
