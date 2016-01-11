@@ -4,6 +4,7 @@ Top priority cities for the app are:
 
 * Thailand - Bangkok, Pattaya, Chiang Mai, Ph__uket
 * Malaysia -Kuala Lumpur, Georgetown, _Borneo_
+
 * Laos - Vientiane, Vang Vieng, Luang Phrabang
 * Cambodia - Siem Reap, Phnom Penh, Sihanoukville
 * Vietnam - Ho Chi Minh, Dalat, Na Thrang, Hoi An, Hanoi
