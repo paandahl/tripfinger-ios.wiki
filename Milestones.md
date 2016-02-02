@@ -1,34 +1,32 @@
 ### Milestone 3: Beta-version
 
-Deadline: 1. February
+Deadline: 15. February
 
-Locations available: Brussels, Bangkok, up to 2 more cities where we have testers
+Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
-This will be the first version with external testers. We have to gather a group of at least 3-5 individuals to test the app through Testflight. 
+This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
-Content-creation tools has to be ready, so Naya can populate cities with sights, hotels, and activities. And edit content.
+### Milestone 4: First iOS release
 
-### Milestone 3: First iOS release
+Deadline: 15. March
 
-Deadline: 1. March
+Locations available: Thailand.
 
-Locations available: Several [[cities]] at usable level. Bangkok at super-level. Thailand as a complete country.
-
-### Milestone 4: Asia-release
+### Milestone 5: Asia-release
 
 Deadline: 1. April
 
-Locations available: Most important countries / cities in south east asia.
+Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
-### Milestone 5: Website-relase
-
-Deadline: 1. May
-
-### Milestone 6: Beta-release for Android
+### Milestone 6: Website-relase
 
 Deadline: 1. May
 
-### Milestone 7: First-release, Android
+### Milestone 7: Beta-release for Android
+
+Deadline: 1. May
+
+### Milestone 8: First-release, Android
 
 Deadline: 1. June
 
