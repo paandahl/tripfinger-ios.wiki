@@ -18,13 +18,13 @@ Tech: Started work on hotel imports. Created search indexing on server. Added su
 
 Content: Finished first version of attractions for Brussels, Bangkok, Pattaya. Lots of pictures taken.
 
-**Future:**
-
-January 2016
+**January 2016**
 
 Latin street names on iOS. As a consequence, needed to implemented a custom parser for OSM-data. 
 Added annotations for subways and shops. Made progress on app itself - close to functioning offline. 
 Did 40 hours of consulting work.
+
+**Future:**
 
 Content: Naya populated attractions for several cities.
 
