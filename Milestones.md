@@ -6,27 +6,35 @@ Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
 This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
-### Milestone 4: First iOS release
+### Milestone 4: Second beta
+
+Deadline 1. March
+
+Locations available: Thailand
+
+This beta will support hotels, and activities.
+
+### Milestone 5: First iOS release
 
 Deadline: 15. March
 
 Locations available: Thailand.
 
-### Milestone 5: Asia-release
+### Milestone 6: Asia-release
 
 Deadline: 1. April
 
 Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
-### Milestone 6: Website-relase
+### Milestone 7: Website-relase
 
 Deadline: 1. May
 
-### Milestone 7: Beta-release for Android
+### Milestone 8: Beta-release for Android
 
 Deadline: 1. May
 
-### Milestone 8: First-release, Android
+### Milestone 9: First-release, Android
 
 Deadline: 1. June
 
