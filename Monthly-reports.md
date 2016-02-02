@@ -24,9 +24,9 @@ Latin street names on iOS. As a consequence, needed to implemented a custom pars
 Added annotations for subways and shops. Made progress on app itself - close to functioning offline. 
 Did 40 hours of consulting work.
 
-**Future:**
-
 Content: Naya populated attractions for several cities.
+
+**Future:**
 
 February 2015
 
