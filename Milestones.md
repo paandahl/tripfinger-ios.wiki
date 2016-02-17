@@ -1,6 +1,6 @@
 ### Milestone 3: Beta-version
 
-Deadline: 15. February
+Deadline: 1. March
 
 Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
@@ -8,7 +8,7 @@ This will be the first version with external testers. We have to get at least a 
 
 ### Milestone 4: Second beta
 
-Deadline 1. March
+Deadline 15. March
 
 Locations available: Thailand
 
@@ -16,13 +16,13 @@ This beta will support hotels, and activities.
 
 ### Milestone 5: First iOS release
 
-Deadline: 15. March
+Deadline: 1. April
 
 Locations available: Thailand.
 
 ### Milestone 6: Asia-release
 
-Deadline: 1. April
+Deadline: 15. April
 
 Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
