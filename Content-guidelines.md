@@ -38,4 +38,5 @@ http://d9eb209bb64f5cf95604f8ecc328515d.cache.sko.fm/ngxmaps/versioned/light/v1/
 
 Remember to set public-read as access right, and to compress the .ngi and .ngi.dat-files.
 
-    gsutil cp -Z -a public-read South\ Korea.ngi gs://tripfinger-maps
+    gsutil cp -a public-read Belgium.skm Belgium.txg gs://tripfinger-maps
+    gsutil cp -Z -a public-read Belgium.ngi Belgium.ngi.dat gs://tripfinger-maps
