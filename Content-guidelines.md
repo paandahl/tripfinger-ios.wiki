@@ -22,3 +22,10 @@ Steps to take after importing a Wikivoyage page:
 * Celebrations
 * Difficulties
 * Other
+
+## Downloading maps
+http://d9eb209bb64f5cf95604f8ecc328515d.cache.sko.fm/ngxmaps/versioned/light/v1/20150413/package/BE.skm?osName=iPhone%20OS&osVer=9.1&appName=no.tripfinger&appVer=1.0&uid=B8796B76-1B07-474C-8220-D956984A9FD3
+
+http://d9eb209bb64f5cf95604f8ecc328515d.cache.sko.fm/ngxmaps/versioned/light/v1/20150413/package/nb_files/BE.zip?osName=iPhone%20OS&osVer=9.1&appName=no.tripfinger&appVer=1.0&uid=B8796B76-1B07-474C-8220-D956984A9FD3
+
+http://d9eb209bb64f5cf95604f8ecc328515d.cache.sko.fm/ngxmaps/versioned/light/v1/20150413/package/textures/BE.txg?osName=iPhone%20OS&osVer=9.1&appName=no.tripfinger&appVer=1.0&uid=B8796B76-1B07-474C-8220-D956984A9FD3
