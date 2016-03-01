@@ -18,21 +18,25 @@ Deadline: 15. April
 
 Locations available: Thailand.
 
-### Milestone 6: Asia-release
+### Milestone 6: Asia-release and 1.1 Beta (Hotels)
 
 Deadline: 1. May
 
 Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
-### Milestone 7: Beta-release website
+### Milestone 7: 1.1 Release and 1.2 Beta (Activities)
+
+Deadline: 15. May
+
+### Milestone 8: Beta-release website
 
 Deadline: 1. June
 
-### Milestone 8: Beta-release Android 
+### Milestone 9: Beta-release Android 
 
 Deadline: 1. July
 
-### Milestone 9: Full release, website, Android, iOS
+### Milestone 10: Full release, website, Android, iOS
 
 Deadline: 1. August
 
