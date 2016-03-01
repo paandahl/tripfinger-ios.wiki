@@ -12,13 +12,13 @@ Deadline 1. April
 
 Locations available: Thailand
 
-### Milestone 5: First iOS release
+### Milestone 5: Beta 3 - This is a fully functional release candidate with payments ready for testing 
 
 Deadline: 15. April
 
 Locations available: Thailand.
 
-### Milestone 6: Asia-release and 1.1 Beta (Hotels)
+### Milestone 6: 1.0 full release with Asia content, and 1.1 Beta (Hotels)
 
 Deadline: 1. May
 
