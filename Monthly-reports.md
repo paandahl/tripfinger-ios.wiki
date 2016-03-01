@@ -26,19 +26,28 @@ Did 40 hours of consulting work.
 
 Content: Naya populated attractions for several cities.
 
+**February 2015**
+
+Added support for islands and world areas. Reworked big parts of app UI, bringing the application close to functional. Added full support for offline content, including search. Introduced support for beta-countries, and made plans for testing.
+Did 20 hours of consulting work.
+
 **Future:**
 
-February 2015
+** March 2015 **
 
-Streamline, test, fix. Release beta. 
+Streamline, test, fix. Release beta. Streamline content for countries that are release candidates.
+
+** April 2015 **
+
+Release app.
 Hotels. Activity bookings. 
 ?? Make app better, improve content ??
 AND - do course on Android dev
 
-March 2015
+May 2015
 
 Make beta of Android app.
 
-April 2015
+June 2015
 
 Make release of Android app.
