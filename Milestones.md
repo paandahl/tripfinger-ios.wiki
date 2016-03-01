@@ -1,4 +1,4 @@
-### Milestone 3: Beta-version
+### Milestone 3: Beta 1
 
 Deadline: 15. March
 
@@ -12,13 +12,17 @@ Deadline 1. April
 
 Locations available: Thailand
 
-### Milestone 5: Beta 3 - This is a fully functional release candidate with payments ready for testing 
+This version fill correct the worst bugs discovered in the first beta.
+
+### Milestone 5: Beta 3 
 
 Deadline: 15. April
 
 Locations available: Thailand.
 
-### Milestone 6: 1.0 full release with Asia content, and 1.1 Beta (Hotels)
+This version will correct more bugs, and introduce support for payments (for testing).
+
+### Milestone 6: Full release with Asia content, and 1.1 Beta (Hotels)
 
 Deadline: 1. May
 
