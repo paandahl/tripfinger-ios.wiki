@@ -1,4 +1,4 @@
-### Milestone 3: Beta 1
+### Milestone: Beta 1
 
 Deadline: 15. March
 
@@ -6,7 +6,7 @@ Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
 This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
-### Milestone 4: Beta 2
+### Milestone: Beta 2
 
 Deadline 1. April
 
@@ -14,7 +14,7 @@ Locations available: Thailand
 
 This version fill correct the worst bugs discovered in the first beta.
 
-### Milestone 5: Beta 3 
+### Milestone: Beta 3 
 
 Deadline: 15. April
 
@@ -22,32 +22,32 @@ Locations available: Thailand.
 
 This version will correct more bugs, and introduce support for payments (for testing).
 
-### Milestone 6: Full release with Asia content, and 1.1 Beta (Hotels)
+### Milestone: Full release with Asia content, and 1.1 Beta (Hotels)
 
 Deadline: 1. May
 
 Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
-### Milestone 7: 1.1 Release and 1.2 Beta (Activities)
+### Milestone: 1.1 Release and 1.2 Beta (Activities)
 
 Deadline: 15. May
 
-### Milestone 8: Beta-release website
+### Milestone: Beta-release website and 1.2 release
 
 Deadline: 1. June
 
-### Milestone 9: Beta-release Android 
+### Milestone: Beta-release Android 
 
 Deadline: 1. July
 
-### Milestone 10: Full release, website, Android, iOS
+### Milestone: Full release, website, Android, iOS
 
 Deadline: 1. August
 
 
 ### Previous milestones:
 
-**Milestone 1: Alpha-version**
+**Milestone: Alpha-version**
 
 Deadline: 10. November
 
@@ -55,7 +55,7 @@ Locations availabe: Brussels
 
 The goal of the first milestone is to demonstrate the product to investors. Another point is to reach a stage where we know more or less where the UI is going, and easier be able to make a roadmap for the final product.
 
-**Milestone 2: Content-creation**
+**Milestone: Content-creation**
 
 Deadline: 23. November
 
