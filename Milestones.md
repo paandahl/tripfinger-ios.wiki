@@ -1,4 +1,4 @@
-### Milestone: Beta 1
+### Milestone: Beta 1 of iOS app
 
 Deadline: 15. March
 
@@ -6,7 +6,7 @@ Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
 This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
-### Milestone: Beta 2
+### Milestone: Beta 2 of iOS app
 
 Deadline 1. April
 
@@ -14,7 +14,7 @@ Locations available: Thailand
 
 This version fill correct the worst bugs discovered in the first beta.
 
-### Milestone: Beta 3 
+### Milestone: Beta 3 of iOS app
 
 Deadline: 15. April
 
