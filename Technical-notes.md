@@ -1,6 +1,10 @@
-Maven-command to update on live:
+Maven-command to update sever on live:
 
-    mvn install && mvn -f container/pom.xml appengine:update
+    mvn gcloud:deploy
+
+To update admin on live:
+
+    gcloud preview app deploy --version 1
 
 Maven-command to generate Java-based Appengine skeleton project:
 
