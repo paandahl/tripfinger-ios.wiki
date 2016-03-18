@@ -4,7 +4,7 @@ Maven-command to update sever on live:
 
 To update admin on live:
 
-    gcloud preview app deploy --version 1
+    gcloud preview app deploy --project tripfinger-admin --version 1
 
 Maven-command to generate Java-based Appengine skeleton project:
 
