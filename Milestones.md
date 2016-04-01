@@ -2,7 +2,7 @@
 
 Deadline: 1. May
 
-Locations available: Russia - Moscow & Spb, Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
+Locations available: Russia, Thailand
 
 This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
@@ -10,15 +10,15 @@ This will be the first version with external testers. We have to get at least a 
 
 Deadline 15. May
 
-Locations available: Thailand
+Locations available: Russia, Thailand
 
-This version fill correct the worst bugs discovered in the first beta.
+This version correct the worst bugs discovered in the first beta.
 
 ### Milestone: Beta 3 of iOS app
 
 Deadline: 1. June
 
-Locations available: Thailand.
+Locations available: Russia, Thailand.
 
 This version will correct more bugs, and introduce support for payments (for testing).
 
@@ -26,7 +26,7 @@ This version will correct more bugs, and introduce support for payments (for tes
 
 Deadline: 15. June
 
-Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
+Locations available: At least Russia, Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
 ### Milestone: 1.1 Release and 1.2 Beta (Activities)
 
