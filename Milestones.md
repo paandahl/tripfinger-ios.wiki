@@ -1,14 +1,14 @@
 ### Milestone: Beta 1 of iOS app
 
-Deadline: 15. March
+Deadline: 1. May
 
-Locations available: Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
+Locations available: Russia - Moscow & Spb, Thailand - Bangkok, Pattaya, Ko Samui, Chiang Mai, Phuket
 
 This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
 
 ### Milestone: Beta 2 of iOS app
 
-Deadline 1. April
+Deadline 15. May
 
 Locations available: Thailand
 
@@ -16,7 +16,7 @@ This version fill correct the worst bugs discovered in the first beta.
 
 ### Milestone: Beta 3 of iOS app
 
-Deadline: 15. April
+Deadline: 1. June
 
 Locations available: Thailand.
 
@@ -24,25 +24,25 @@ This version will correct more bugs, and introduce support for payments (for tes
 
 ### Milestone: Full release with Asia content, and 1.1 Beta (Hotels)
 
-Deadline: 1. May
+Deadline: 15. June
 
 Locations available: At least Thailand, Laos, Cambodia, Vietnam, Malaysia.
 
 ### Milestone: 1.1 Release and 1.2 Beta (Activities)
 
-Deadline: 15. May
+Deadline: 1. July
 
 ### Milestone: Beta-release website and 1.2 release
 
-Deadline: 1. June
+Deadline: 15. July
 
 ### Milestone: Beta-release Android 
 
-Deadline: 1. July
+Deadline: 15. August
 
 ### Milestone: Full release, website, Android, iOS
 
-Deadline: 1. August
+Deadline: 1. September
 
 
 ### Previous milestones:
