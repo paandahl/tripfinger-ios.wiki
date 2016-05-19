@@ -1,32 +1,32 @@
 ### Milestone: Beta 1 of iOS app
 
-Deadline: 1. May
+Deadline: 22. May
 
-Locations available: Russia, Thailand
+Locations available: Half-baked cities.
 
-This will be the first version with external testers. We have to get at least a couple of individuals to test the app through Testflight. 
+This is the first version that will be submitted for beta testing. We'll go through the procedure, and test that it works as expected. 
 
 ### Milestone: Beta 2 of iOS app
 
-Deadline 15. May
+Deadline 29. May
 
-Locations available: Russia, Thailand
+Locations available: Georgia
 
-This version correct the worst bugs discovered in the first beta.
+This version correct the worst bugs discovered in the first beta. Georgia will be streamlined. We will try to find testers for it.
 
 ### Milestone: Beta 3 of iOS app
 
-Deadline: 1. June
+Deadline: 5. June
 
-Locations available: Russia, Thailand.
+Locations available: Georgia, Armenia.
 
 This version will correct more bugs, and introduce support for payments (for testing).
 
-### Milestone: Full release with Asia content, and 1.1 Beta (Hotels)
+### Milestone: Bugfix release with content, and 1.1 Beta (Hotels)
 
 Deadline: 15. June
 
-Locations available: At least Russia, Thailand, Laos, Cambodia, Vietnam, Malaysia.
+Locations available: At least Georgia, Armenia, Russia.
 
 ### Milestone: 1.1 Release and 1.2 Beta (Activities)
 
