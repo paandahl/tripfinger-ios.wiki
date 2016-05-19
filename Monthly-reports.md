@@ -31,23 +31,10 @@ Content: Naya populated attractions for several cities.
 Added support for islands and world areas. Reworked big parts of app UI, bringing the application close to functional. Added full support for offline content, including search. Introduced support for beta-countries, and made plans for testing.
 Did 20 hours of consulting work.
 
-**Future:**
+**March 2015**
 
-** March 2015 **
+Brought iOS app to the brink of beta-testing.
 
-Streamline, test, fix. Release beta. Streamline content for countries that are release candidates.
+**April-May 2015**
 
-** April 2015 **
-
-Release app.
-Hotels. Activity bookings. 
-?? Make app better, improve content ??
-AND - do course on Android dev
-
-May 2015
-
-Make beta of Android app.
-
-June 2015
-
-Make release of Android app.
+Decided to replace the map-system with Maps.ME. Reworked the entire app, and closed around 40 issues in introducing the new system.
