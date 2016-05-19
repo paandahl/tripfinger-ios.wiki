@@ -22,11 +22,13 @@ Locations available: Georgia, Armenia.
 
 This version will correct more bugs, and introduce support for payments (for testing).
 
-### Bugfix release with content, and 1.1 Beta (Hotels)
+### 1.0 Release, and 1.1 Beta (Hotels)
 
 Deadline: 15. June
 
 Locations available: At least Georgia, Armenia, Russia.
+
+Full release in app store.
 
 ### 1.1 Release and 1.2 Beta (Activities)
 
