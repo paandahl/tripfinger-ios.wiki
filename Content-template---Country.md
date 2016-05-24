@@ -70,3 +70,22 @@ List major phone operators, and give general information about mobile internet.
 
 Then one section about regular internet / Wi-Fi access.
 
+## Transportation
+
+Short paragraph about main method for arriving/leaving.
+
+Short paragraph about domestic travels.
+
+### Airports, Trains, Cars, etc.
+
+International section and domestic section, outlining the general details
+
+## Food / drinks
+
+## Accomodation
+
+## Shopping
+
+
+
+### Ferries
