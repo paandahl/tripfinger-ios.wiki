@@ -35,3 +35,38 @@ Explain in a paragraph which languages are spoken.
 Tell a bit about the local language, and give a couple of example phrases.
 
 Took 0,5 hours for Georgia.
+
+## Practicalities
+
+### Money
+
+Introduce the currency.
+
+Write something about the state of ATMs, and exchange offices.
+
+### Tipping
+
+Basic tipping advice.
+
+### Visas
+
+First one paragraph with information about EU/EEA, and eventually major groups with similar rules.
+
+Then one paragraph covering the rest.
+
+Then lists of countries with different rules.
+
+### Safety
+
+General safety advice. Use gov.uk as source (google country name + travel advice).
+
+### Health
+
+General advice about hospitals. Use gov.uk as source
+
+### Internet
+
+List major phone operators, and give general information about mobile internet.
+
+Then one section about regular internet / Wi-Fi access.
+
