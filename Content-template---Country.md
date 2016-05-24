@@ -33,3 +33,5 @@ Explain in a paragraph which languages are spoken.
 **The local language**
 
 Tell a bit about the local language, and give a couple of example phrases.
+
+Took 0,5 hours for Georgia.
