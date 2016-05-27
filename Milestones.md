@@ -1,11 +1,3 @@
-### Beta 1 of iOS app
-
-Deadline: 22. May
-
-Locations available: Half-baked cities.
-
-This is the first version that will be submitted for beta testing. We'll go through the procedure, and test that it works as expected. 
-
 ### Beta 2 of iOS app
 
 Deadline 29. May
@@ -48,6 +40,14 @@ Deadline: 1. September
 
 
 ### Previous milestones:
+
+**Beta 1 of iOS app**
+
+Deadline: 22. May
+
+Locations available: Half-baked cities.
+
+This is the first version that will be submitted for beta testing. We'll go through the procedure, and test that it works as expected. 
 
 **Alpha-version**
 
