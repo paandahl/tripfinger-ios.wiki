@@ -85,4 +85,6 @@ http://www.flightconnections.com/
 
 -## Accomodation
 
+Average price for double room: Go to capital on booking.com. Choose a one night stay for two on a Tuesday, a couple of months into the future (not in tourist season). Make sure only private rooms are displayed, and sort by price. Take the first three options with a rating above 7.0, and figure out average price from that.
+
 -## Shopping
