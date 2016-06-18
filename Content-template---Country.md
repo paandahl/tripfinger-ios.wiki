@@ -14,7 +14,10 @@ Explain through text the main things to see. Link to regions / listings where ap
 
 **History**
 
-Take history from Wikipedia and rewrite the best parts until we are left with no more than 10.000 characters. Try to write it slightly more entertaining, instead of focusing on the neutrality that is expected on Wikipedia. If possible, add linked references to regions or listings of interest.
+Take history from Wikipedia and rewrite the best parts until we are left with no more than 10.000 characters. Try to write it slightly more entertaining by focusing on a couple of core themes, and avoiding the focusing on the neutrality that is expected on Wikipedia. If possible, add linked references to regions or listings of interest.
+
+Example core themes for Georgia: King Tamar, Abkhazia Conflict, Russian Invasion
+Example core themes for Armenia: Genocide, Karabakh War
 
 Took 3,5 hours for Georgia. 1h reading and copying text. 2,5h rewriting it.
 
