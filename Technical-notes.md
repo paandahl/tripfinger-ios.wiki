@@ -8,7 +8,7 @@ Maven-command to update sever on live:
 
 To update admin on live:
 
-    gcloud preview app deploy --project tripfinger-admin --version 1
+    gulp deploy
 
 To update site on live:
 
