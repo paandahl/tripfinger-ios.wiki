@@ -1,12 +1,26 @@
-### Beta 2 of iOS app
+### 1.0 Release
 
-Deadline 29. May
+Deadline: 1. July
 
-Locations available: Georgia
+Locations available: At least Georgia, Armenia.
 
-This version correct the worst bugs discovered in the first beta. Georgia will be streamlined. We will try to find testers for it.
+Full release in app store.
 
-### Beta 3 of iOS app
+### 1.1 Beta (Hotels)
+
+Deadline 15. July
+
+### Website-release
+
+Deadline: 1. August
+
+### Android-release
+
+Deadline: 1. September
+
+### Previous milestones:
+
+**Beta 3 of iOS app**
 
 Deadline: 5. June
 
@@ -14,32 +28,13 @@ Locations available: Georgia, Armenia.
 
 This version will correct more bugs, and introduce support for payments (for testing).
 
-### 1.0 Release, and 1.1 Beta (Hotels)
+**Beta 2 of iOS app**
 
-Deadline: 15. June
+Deadline 29. May
 
-Locations available: At least Georgia, Armenia, Russia.
+Locations available: Georgia
 
-Full release in app store.
-
-### 1.1 Release and 1.2 Beta (Activities)
-
-Deadline: 1. July
-
-### Beta-release website and 1.2 release
-
-Deadline: 15. July
-
-### Beta-release Android 
-
-Deadline: 15. August
-
-### Full release, website, Android, iOS
-
-Deadline: 1. September
-
-
-### Previous milestones:
+This version correct the worst bugs discovered in the first beta. Georgia will be streamlined. We will try to find testers for it.
 
 **Beta 1 of iOS app**
 
