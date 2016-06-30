@@ -38,3 +38,7 @@ Brought iOS app to the brink of beta-testing.
 **April-May 2015**
 
 Decided to replace the map-system with Maps.ME. Reworked the entire app, and closed around 40 issues in introducing the new system.
+
+**June 2015**
+
+Introduced support for in-app purchases, push notifications, analytics. Finished first version of content for Georgia and Armenia.
