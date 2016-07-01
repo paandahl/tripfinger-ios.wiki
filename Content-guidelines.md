@@ -1,10 +1,8 @@
-1. [[POI gathering]]
+## Text style
 
-Steps to take after importing a Wikivoyage page:
+We try to stick to UK spelling. If there are UK/US expressions to choose from, we lean towards UK, but choose the US one, if it's more universally understood.
 
-* Check if there are useful description lists (easier done through code)
-* Manually re-create {{Regionlist}}
-* Manually copy relevant content from {{Infobox}}-templates.
+http://www.oxforddictionaries.com/words/british-and-american-terms
 
 ## List of content
 
