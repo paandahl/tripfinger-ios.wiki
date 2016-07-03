@@ -1,7 +1,6 @@
 To start datastore emulator (for running tests):
 
-    /Applications/google-cloud-sdk/platform/gcd/gcd.sh start --host=localhost --port=8085 --store_on_disk=False --consistency=1 --alw_remote_shutdown /Users/prebenl/.config/gcloud/emulators/datastore
-
+    gcloud beta emulators datastore start --no-store-on-disk --host-port 127.0.0.1:8085
 Maven-command to update sever on live:
 
     mvn gcloud:deploy
