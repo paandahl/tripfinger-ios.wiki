@@ -1,24 +1,25 @@
-### 1.0 Release
+
+### Website-release
+
+Deadline: 1. September
+
+### Android-release
+
+Deadline: 1. October
+
+### Previous milestones:
+
+**1.1 Beta (Hotels)**
+
+Deadline 15. July
+
+**1.0 Release**
 
 Deadline: 1. July
 
 Locations available: At least Georgia, Armenia.
 
 Full release in app store.
-
-### 1.1 Beta (Hotels)
-
-Deadline 15. July
-
-### Website-release
-
-Deadline: 1. August
-
-### Android-release
-
-Deadline: 1. September
-
-### Previous milestones:
 
 **Beta 3 of iOS app**
 
