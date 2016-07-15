@@ -1,20 +1,5 @@
 Welcome to the tripfinger wiki!
 
-* [[Content guidelines]]
-
-* [[Technical notes]]
-* [[Photo details]]
-* [[Style guide Java]]
-
-* [[Milestones]]
-* [[Monthly reports]]
-* [[Beta testers]]
-
-### Post version 1.0 features:
-
-* Internationalization of UI
-* Internationalization of content
-
 ### Things Naya can work with when she starts:
 * Importing cities from Wikitravel
     * Refining text
