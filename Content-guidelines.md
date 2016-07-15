@@ -21,7 +21,14 @@ http://www.oxforddictionaries.com/words/british-and-american-terms
 * Difficulties
 * Other
 
-## Downloading maps
+## Downloading MWM maps
+
+1. Go to http://direct.mapswithme.com/direct/latest, and figure out which folder has the version you need.
+2. Fire up a new GCE instance and SSH in.
+3. `wget -m -np --wait=1 http://direct.mapswithme.com/direct/160101`
+4. Go to the folder holding the files and run: `gsutil cp *.txt gs://tripfinger-newmaps/ios/160101`
+
+## Downloading Skobbler maps
 **1. Manually download the three files:**
 
 http://d9eb209bb64f5cf95604f8ecc328515d.cache.sko.fm/ngxmaps/versioned/light/v1/20150413/package/BE.skm?osName=iPhone%20OS&osVer=9.1&appName=no.tripfinger&appVer=1.0&uid=B8796B76-1B07-474C-8220-D956984A9FD3
