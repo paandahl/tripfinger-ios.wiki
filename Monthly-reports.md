@@ -26,19 +26,19 @@ Did 40 hours of consulting work.
 
 Content: Naya populated attractions for several cities.
 
-**February 2015**
+**February 2016**
 
 Added support for islands and world areas. Reworked big parts of app UI, bringing the application close to functional. Added full support for offline content, including search. Introduced support for beta-countries, and made plans for testing.
 Did 20 hours of consulting work.
 
-**March 2015**
+**March 2016**
 
 Brought iOS app to the brink of beta-testing.
 
-**April-May 2015**
+**April-May 2016**
 
 Decided to replace the map-system with Maps.ME. Reworked the entire app, and closed around 40 issues in introducing the new system.
 
-**June 2015**
+**June 2016**
 
 Introduced support for in-app purchases, push notifications, analytics. Finished first version of content for Georgia and Armenia.
