@@ -40,7 +40,7 @@ Get boundaries:
 1. Go to http://direct.mapswithme.com/direct/latest, and figure out which folder has the version you need.
 2. Fire up a new GCE instance and SSH in.
 3. `wget -m -np --wait=1 http://direct.mapswithme.com/direct/160101`
-4. Go to the folder holding the files and run: `gsutil cp *.txt gs://tripfinger-newmaps/ios/160101`
+4. Go to the folder holding the files and run: `gsutil -m cp -a public-read * gs://tripfinger-newmaps/ios/160101`
 
 ## Downloading Skobbler maps
 **1. Manually download the three files:**
