@@ -1,3 +1,7 @@
+* [Site](https://github.com/prebenl/tripfinger-site/issues)
+* [Server](https://github.com/prebenl/tripfinger-server/issues)
+* [Admin](https://github.com/prebenl/tripfinger-admin/issues)
+
 Welcome to the tripfinger wiki!
 
 ### Things Naya can work with when she starts:
