@@ -1,6 +1,6 @@
 # Selection for carousels on website
 
-## Attraction
+## Attractions
 
 We have four slots. For a capital city, let's try to include:
 * The main symbol of the city (eiffel tower, big ben, etc.)
@@ -9,6 +9,22 @@ We have four slots. For a capital city, let's try to include:
 * At least one thing unique, alternative or weird (sunset hill in Tbilisi)
 
 The puppet theatre in Tbilisi actually checks three of those boxes, but you get the idea.
+
+## Accomodation
+
+Random selection?
+
+## Transportation
+
+Main airport. Main train station. Main bus station. 
+
+## Food and drinks
+
+The four best / most unique.
+
+## Shopping, Information
+
+None?
 
 # Gathering attractions
 
