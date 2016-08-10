@@ -1,4 +1,16 @@
-# Attractions
+# Selection for carousels on website
+
+## Attraction
+
+We have four slots. For a capital city, let's try to include:
+* The main symbol of the city (eiffel tower, big ben, etc.)
+* At least one activity (baths in Tbilisi, hike in Svaneti, etc.)
+* At least one thing cultural (puppet theatre in Tbilisi, ballet in Moscow)
+* At least one thing unique, alternative or weird (sunset hill in Tbilisi)
+
+The puppet theatre in Tbilisi actually checks three of those boxes, but you get the idea.
+
+# Gathering attractions
 
 * Check the attractions section of wikivoyage, delet not interesting ones. For interesting attractions add google coordinates and pictures. 
 * Go throug TripAdvisor.com and choose 30 first in the list of sights/museums/parks.
@@ -9,7 +21,7 @@
 * Make a list of free attractions/activities.
 
 
-# Hotels
+# Gathering hotels
 
 If there are enough options within our price range, the max. number should be:
 
