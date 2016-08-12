@@ -1,6 +1,7 @@
-* [Site](https://github.com/prebenl/tripfinger-site/issues)
-* [Server](https://github.com/prebenl/tripfinger-server/issues)
-* [Admin](https://github.com/prebenl/tripfinger-admin/issues)
+* Server - [Issues](https://github.com/prebenl/tripfinger-server/issues) | [Wiki](https://github.com/prebenl/tripfinger-server/wiki)
+* Admin - [Issues](https://github.com/prebenl/tripfinger-admin/issues) | [Wiki](https://github.com/prebenl/tripfinger-admin/wiki)
+* Site - [Issues](https://github.com/prebenl/tripfinger-site/issues) | [Wiki](https://github.com/prebenl/tripfinger-site/issues)
+
 
 Welcome to the tripfinger wiki!
 
