@@ -43,10 +43,10 @@ Decided to replace the map-system with Maps.ME. Reworked the entire app, and clo
 
 Introduced support for in-app purchases, push notifications, analytics. Finished first version of content for Georgia and Armenia.
 
-** July 2016**
+**July 2016**
 
 Released app. Made a launch campaign. Did a lot of bugfixing. Started working on website.
 
-** August 2016**
+**August 2016**
 
 Released website. Fixed bugs on website and app. Worked a lot with marketing / analytics. Started Android course.
