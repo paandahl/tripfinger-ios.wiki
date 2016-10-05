@@ -34,7 +34,7 @@ Deadline: 5. June
 
 Locations available: Georgia, Armenia.
 
-This version will correct more bugs, and introduce support for payments (for testing).
+This version will correct more bugs, and introduce support for payments (for testing). Switched to Maps.me map rendering.
 
 **Beta 2 of iOS app**
 
