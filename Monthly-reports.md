@@ -50,3 +50,7 @@ Released app. Made a launch campaign. Did a lot of bugfixing. Started working on
 **August 2016**
 
 Released website. Fixed bugs on website and app. Worked a lot with marketing / analytics. Started Android course.
+
+**September 2016**
+
+Finished course on Android & Firebase. One week vacation. Remade menu UI on app. Made a Firebase-stored version of bookmarks, and integrated with MWM code. Made proof of concept with map in React Native for iOS & Android. Started implementing new iOS version in React Native.
