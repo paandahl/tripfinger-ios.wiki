@@ -1,4 +1,4 @@
-### BenWixen first part of React course + first part of ES6 course
+### BenWixen first part of React Native course + first part of ES6 course
 
 Deadline: 1. January
 
