@@ -1,13 +1,20 @@
+### BenWixen first part of React course + first part of ES6 course
 
-### Website-release
+Deadline: 1. January
 
-Deadline: 1. September
+### Thailand content + campaign
 
-### Android-release
+Deadline: 24. Desember
 
-Deadline: 1. October
+### Android-release & iOS re-release (React Native)
+
+Deadline: 5. November
 
 ### Previous milestones:
+
+**Website-release**
+
+Deadline: 1. September
 
 **1.1 Beta (Hotels)**
 
